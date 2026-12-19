@@ -7,7 +7,12 @@
 
 <h1 align="center">PRTS-PC Global</h1>
 
-<p align="center"><strong>Free forever.</strong> Community-run. No paid keys.<br>Arknights for Windows x64 · EN &amp; TW · Press <kbd>F4</kbd> in game</p>
+<p align="center">
+  <a href="https://discord.gg/8uXhmBY9X5"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&amp;logo=discord&amp;logoColor=white" height="26" alt="Join our Discord"></a>&nbsp;
+  <a href="https://github.com/zsl040720/PRTS-PC-global"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" height="26" alt="View PRTS-PC Global on GitHub"></a>
+</p>
+
+<p align="center"><strong>Free forever.</strong> Maintained by Sakura. No paid keys.<br>Arknights for Windows x64 · EN &amp; TW · Press <kbd>F4</kbd> in game</p>
 
 <p align="center"><a href="https://github.com/zsl040720/PRTS-PC-global/releases"><strong>Download for Windows</strong></a>　·　<a href="https://discord.gg/8uXhmBY9X5">Get a free key on Discord</a>　·　<a href="README.zh-TW.md">繁體中文</a></p>
 

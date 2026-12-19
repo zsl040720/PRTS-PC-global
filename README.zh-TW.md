@@ -7,7 +7,12 @@
 
 <h1 align="center">PRTS-PC Global</h1>
 
-<p align="center"><strong>永久公益免費。</strong>由社群維護，通用卡密免費領取。<br>《明日方舟》Windows 64 位元版 · 英文服與台服 · 遊戲中按 <kbd>F4</kbd> 開啟選單</p>
+<p align="center">
+  <a href="https://discord.gg/8uXhmBY9X5"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&amp;logo=discord&amp;logoColor=white" height="26" alt="加入 Discord 社群"></a>&nbsp;
+  <a href="https://github.com/zsl040720/PRTS-PC-global"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" height="26" alt="前往 GitHub 專案首頁"></a>
+</p>
+
+<p align="center"><strong>永久公益免費。</strong>由 Sakura 維護，通用卡密免費領取。<br>《明日方舟》Windows 64 位元版 · 英文服與台服 · 遊戲中按 <kbd>F4</kbd> 開啟選單</p>
 
 <p align="center"><a href="https://github.com/zsl040720/PRTS-PC-global/releases"><strong>下載 Windows 版</strong></a>　·　<a href="https://discord.gg/8uXhmBY9X5">在 Discord 領取免費卡密</a>　·　<a href="README.md">English</a></p>
 
