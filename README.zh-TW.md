@@ -1,78 +1,111 @@
-# PRTS-PC Global
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/priestess-dark.gif">
+    <img src="images/priestess.gif" width="236" alt="Priestess">
+  </picture>
+</p>
 
-[English](README.md) · **繁體中文** · [下載 Windows 版](https://github.com/zsl040720/PRTS-PC-global/releases) · [Discord](https://discord.gg/8uXhmBY9X5)
+<h1 align="center">PRTS-PC Global</h1>
 
-在《明日方舟》裡按 **F4** 就能開啟選單。想看影格率、切換歌曲或跟著歌詞唱，都不用切出遊戲。支援 **Windows 64 位元**，適用於英文服（EN）與台服（TW）的 PC 版。
+<p align="center"><strong>永久公益免費。</strong>由社群維護，通用卡密免費領取。<br>《明日方舟》Windows 64 位元版 · 英文服與台服 · 遊戲中按 <kbd>F4</kbd> 開啟選單</p>
 
-| 亮色主題 | 暗色主題 |
+<p align="center"><a href="https://github.com/zsl040720/PRTS-PC-global/releases"><strong>下載 Windows 版</strong></a>　·　<a href="https://discord.gg/8uXhmBY9X5">在 Discord 領取免費卡密</a>　·　<a href="README.md">English</a></p>
+
+<p align="center"><a href="images/zh-TW-welcome.png"><img src="images/zh-TW-welcome.png" width="520" alt="你好！選擇慣用語言。"></a></p>
+
+## 功能一覽
+
+點選圖片即可放大。各伺服器的功能以遊戲內選單為準。
+
+| 戰鬥 · 自動開技與攻擊範圍 | 狀態預覽 · 免疫效果與隱匿 |
 | :---: | :---: |
-| [![亮色選單，可切換靈動島樣式與調整大小](images/zh-TW-day.png)](images/zh-TW-day.png) | [![暗色選單，顯示相同的外觀設定](images/zh-TW-night.png)](images/zh-TW-night.png) |
+| [![戰鬥 · 自動開技與攻擊範圍](images/zh-TW-combat.png)](images/zh-TW-combat.png) | [![狀態預覽 · 免疫效果與隱匿](images/zh-TW-status.png)](images/zh-TW-status.png) |
 
-[第一次使用](#第一次使用) · [靈動島](#靈動島) · [視窗比例](#視窗比例) · [常見問題](#常見問題)
-
-### PRTS-PC 2.0 · 來時路
-
-[![到嗶哩嗶哩觀看 PRTS-PC 2.0 宣傳影片](images/prts-pc-2.0.png)](https://www.bilibili.com/video/BV1caUMzPEQW/)
-
-[在 B 站觀看](https://www.bilibili.com/video/BV1caUMzPEQW/) · 1 分 54 秒 · 中文
-
-影片記錄的是 PRTS-PC 國服版一路走來的歷程。外服版的畫面請參考本頁的螢幕截圖。
-
-## 第一次使用
-
-1. **下載程式。** 前往 [Releases](https://github.com/zsl040720/PRTS-PC-global/releases)，在 **Assets** 下方找檔名以 `PRTS-PC-Global-` 開頭的 ZIP 壓縮檔。**Source code** 的兩個下載連結都不含主程式。
-2. **完整解壓縮。** 請在遊戲資料夾以外另建一個空資料夾，將整包解壓縮到裡面。開啟 `ArkPC-Global`，執行 **`PRTS-PC-Global.exe`**。旁邊的 `app` 資料夾請留在原處。
-3. **先選語言，再選伺服器。** 選擇**英文服**或**台服**，指定該服遊戲資料夾裡的 **`Arknights.exe`**，再點一下「**開始遊戲**」。請勿選到官方啟動器。變更介面語言不會切換伺服器。
-
-| 選擇介面語言 | 開始遊戲前，確認右下角的伺服器 |
+| 戰鬥資料 · 敵人血量與隊伍傷害 | 節奏與結算 · 戰鬥速度與出怪間隔 |
 | :---: | :---: |
-| [![選擇語言畫面，已選取繁體中文](images/zh-TW-language.png)](images/zh-TW-language.png) | [![啟動器右下角已選取台服](images/zh-TW-launcher.png)](images/zh-TW-launcher.png) |
+| [![戰鬥資料 · 敵人血量與隊伍傷害](images/zh-TW-stats.png)](images/zh-TW-stats.png) | [![節奏與結算 · 戰鬥速度與出怪間隔](images/zh-TW-flow.png)](images/zh-TW-flow.png) |
 
-### 領取本月卡密
+| 基建 · 收取資源與自動換班 | MAA 聯動 · 選擇連線方式 |
+| :---: | :---: |
+| [![基建 · 收取資源與自動換班](images/zh-TW-base.png)](images/zh-TW-base.png) | [![MAA 聯動 · 選擇連線方式](images/zh-TW-maa.png)](images/zh-TW-maa.png) |
 
-前往 [Discord](https://discord.gg/8uXhmBY9X5)，在置頂訊息中複製本月的 **PRTS-PC Global 卡密**。也可以從登入畫面點選 **NO CARD KEY? GET ONE** 前往。
+## 亮色與暗色
 
-進入遊戲後按 **F4**。第一次使用時，請先依畫面提示完成歡迎流程並閱讀聲明。在 **PASSWORD** 欄旁點一下 **PASTE** 貼上卡密，再點右側箭頭登入。**這裡要填的是卡密，請勿輸入遊戲帳號的密碼。**
+點一下頂端的開關就能切換主題，原有設定都會保留。
+
+<p align="center"><img src="images/zh-TW-theme.gif" width="640" alt="同一個選單的亮暗主題對照"></p>
+
+## 個人化
+
+| 挑選靈動島頁面，拖曳調整順序 | 切換語言與設定快速鍵 |
+| :---: | :---: |
+| [![挑選靈動島頁面，拖曳調整順序](images/zh-TW-pages.png)](images/zh-TW-pages.png) | [![切換語言與設定快速鍵](images/zh-TW-general.png)](images/zh-TW-general.png) |
 
 <details>
-<summary>卡密要貼在哪裡？</summary>
+<summary>更多設定：位置、外觀、歌詞與效能</summary>
 
-![登入畫面右側的 PASSWORD 欄位、PASTE 按鈕與登入箭頭](images/zh-TW-signin.png)
+| 靠上、靠左或靠右顯示 | 選擇外觀與大小 |
+| :---: | :---: |
+| [![靠上、靠左或靠右顯示](images/zh-TW-layout.png)](images/zh-TW-layout.png) | [![選擇外觀與大小](images/zh-TW-day.png)](images/zh-TW-day.png) |
+
+| 調整歌詞時間 | 選擇要顯示的效能指標 |
+| :---: | :---: |
+| [![調整歌詞時間](images/zh-TW-music-card.png)](images/zh-TW-music-card.png) | [![選擇要顯示的效能指標](images/zh-TW-perf-card.png)](images/zh-TW-perf-card.png) |
 
 </details>
 
 ## 靈動島
 
-將滑鼠移到遊戲視窗上方的靈動島就能展開，點左右箭頭即可切換頁面。到「**個人化 → 頁面管理**」選擇要顯示的頁面，也可以拖曳調整順序。
+將滑鼠移到靈動島上就能展開。不用切出遊戲，就能換歌、看天氣或查看掉幀的時間點。
 
-| 天氣 | 效能 |
+<p align="center"><a href="images/zh-TW-music.png"><img src="images/zh-TW-music.png" width="510" alt="播放控制與同步歌詞"></a></p>
+
+| 天氣 · 未來七天預報 | 效能 · 影格率與影格時間 |
 | :---: | :---: |
-| [![臺北市目前天氣與七天預報](images/zh-TW-island.png)](images/zh-TW-island.png) | [![最近一分鐘的影格率與影格時間](images/zh-TW-perf.png)](images/zh-TW-perf.png) |
+| [![天氣 · 未來七天預報](images/zh-TW-island.png)](images/zh-TW-island.png) | [![效能 · 影格率與影格時間](images/zh-TW-perf.png)](images/zh-TW-perf.png) |
 
-在「天氣」那一列選好城市，就能查看天氣預報。切到「效能」頁，點一下「影格率」，即可查看最近一分鐘的影格率與影格時間。圖表中的數值僅供示範。
+## 開始使用
 
-### 音樂
+1. 到 [Releases](https://github.com/zsl040720/PRTS-PC-global/releases) 的 **Assets** 下載 `PRTS-PC-Global-*.zip`，完整解壓縮到遊戲資料夾以外的位置。
+2. 執行 **`ArkPC-Global/PRTS-PC-Global.exe`**。選好語言與伺服器，指定該服的 **`Arknights.exe`**，再點「開始遊戲」。
+3. 進入遊戲後按 **F4**，依照歡迎畫面操作。到 [Discord 置頂訊息](https://discord.gg/8uXhmBY9X5) 領取免費通用卡密，在 **PASSWORD** 旁點 **PASTE**，再點右側箭頭。**請貼上卡密，勿輸入遊戲密碼。**
 
-用支援的播放器播放歌曲，再打開靈動島的「音樂」頁，就能暫停、切歌或調整音量。有同步歌詞時，開啟「島上歌詞」，收合後也能看到正在唱的那一句。
+<details>
+<summary>查看啟動器與登入畫面</summary>
 
-<p align="center"><a href="images/zh-TW-music.png"><img src="images/zh-TW-music.png" width="620" alt="靈動島的音樂播放控制與同步歌詞"></a></p>
+| 選擇語言 | 選擇伺服器與遊戲資料夾 |
+| :---: | :---: |
+| [![選擇語言](images/zh-TW-language.png)](images/zh-TW-language.png) | [![選擇伺服器與遊戲資料夾](images/zh-TW-launcher.png)](images/zh-TW-launcher.png) |
 
-## 視窗比例
+<p align="center"><a href="images/zh-TW-signin.png"><img src="images/zh-TW-signin.png" width="600" alt="在此貼上免費通用卡密"></a></p>
 
-使用「**MAA 聯動**」時，遊戲視窗若不是 16:9，MAA 可能會點錯位置。視窗模式下出現提示時，可以選擇標有「**推薦**」的尺寸。下圖以 1920 × 1200 為例，建議調整為 1600 × 900。想保留原本大小，點「取消」即可。
+</details>
 
-<p align="center"><a href="images/zh-TW-ratio.png"><img src="images/zh-TW-ratio.png" width="620" alt="建議將遊戲視窗調整為 1600 × 900"></a></p>
+<details>
+<summary>常見問題 · 切換伺服器、遊戲更新與免費卡密</summary>
 
-## 常見問題
+**如何切換伺服器？**<br>
+點「開始遊戲」旁的小圓鈕加入另一個遊戲用戶端，再按 **←** 或 **→** 切換。變更語言不會切換伺服器。
 
-**英文服和台服都裝了，每次都要重新選檔案嗎？**  
-不用。點一下「開始遊戲」旁的小圓鈕，加入另一個伺服器。兩邊的路徑都設定好後，用鍵盤的 **←** 或 **→** 就能切換。
+**遊戲打不開怎麼辦？**<br>
+先關閉遊戲，從官方啟動器完成更新，再確認遊戲執行檔選對了。解壓縮後，請將 `app` 資料夾留在主程式旁。
 
-**怎麼切換語言或主題？**  
-在「個人化 → 通用」可以變更語言和選單快速鍵。點一下選單頂端的開關就能切換亮色與暗色。若要變更啟動器語言，請點啟動器右上角的齒輪。
+**卡密過期了怎麼辦？**<br>
+到 [Discord](https://discord.gg/8uXhmBY9X5) 置頂訊息複製最新的免費通用卡密。需要協助時請提供版本與錯誤訊息，別貼出卡密。
 
-**點了「開始遊戲」卻打不開，怎麼辦？**  
-先關閉遊戲，用官方啟動器完成更新。確認遊戲已完全關閉，再開啟 PRTS-PC，檢查選取的遊戲程式是否對應到正確的伺服器。
+</details>
 
-**卡密過期了怎麼辦？**  
-請到 [Discord](https://discord.gg/8uXhmBY9X5) 的置頂訊息複製最新卡密。如果仍無法登入，請提供伺服器、PRTS-PC 版本和完整錯誤訊息。附上螢幕截圖前，請遮住卡密和帳號資訊。
+<details>
+<summary>MAA · 確認視窗比例</summary>
+
+為避免點錯位置，建議使用 **16:9** 的遊戲視窗。看到提示時可選擇建議尺寸，也可以取消並保留目前的大小。
+
+<p align="center"><a href="images/zh-TW-ratio.png"><img src="images/zh-TW-ratio.png" width="560" alt="視窗大小建議"></a></p>
+
+</details>
+
+## PRTS-PC 2.0 · 來時路
+
+[![前往嗶哩嗶哩觀看 PRTS-PC 2.0 影片](images/prts-pc-2.0.png)](https://www.bilibili.com/video/BV1caUMzPEQW/)
+
+[在嗶哩嗶哩觀看](https://www.bilibili.com/video/BV1caUMzPEQW/) · 1:54 · 中文版

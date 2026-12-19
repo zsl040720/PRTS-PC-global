@@ -1,78 +1,111 @@
-# PRTS-PC Global
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/priestess-dark.gif">
+    <img src="images/priestess.gif" width="236" alt="Priestess">
+  </picture>
+</p>
 
-**English** · [繁體中文](README.zh-TW.md)　|　[Download for Windows](https://github.com/zsl040720/PRTS-PC-global/releases) · [Discord](https://discord.gg/8uXhmBY9X5)
+<h1 align="center">PRTS-PC Global</h1>
 
-Open the menu with **F4** in Arknights. Check your frame rate, follow the lyrics or switch tracks without leaving the game. Supports the **EN** and **TW** PC clients on **Windows x64**.
+<p align="center"><strong>Free forever.</strong> Community-run. No paid keys.<br>Arknights for Windows x64 · EN &amp; TW · Press <kbd>F4</kbd> in game</p>
 
-| Light | Dark |
+<p align="center"><a href="https://github.com/zsl040720/PRTS-PC-global/releases"><strong>Download for Windows</strong></a>　·　<a href="https://discord.gg/8uXhmBY9X5">Get a free key on Discord</a>　·　<a href="README.zh-TW.md">繁體中文</a></p>
+
+<p align="center"><a href="images/en-welcome.png"><img src="images/en-welcome.png" width="520" alt="Hello! Pick a language to get started."></a></p>
+
+## Inside the menu
+
+Click any screenshot to zoom in. Features vary by server.
+
+| Combat · Auto skills and attack range | Status preview · Immunities and stealth |
 | :---: | :---: |
-| [![Light menu with Island skins and size controls](images/en-day.png)](images/en-day.png) | [![Dark menu with the same appearance controls](images/en-night.png)](images/en-night.png) |
+| [![Combat · Auto skills and attack range](images/en-combat.png)](images/en-combat.png) | [![Status preview · Immunities and stealth](images/en-status.png)](images/en-status.png) |
 
-[First launch](#first-launch) · [The Island](#the-island) · [Window size](#window-size) · [FAQ](#faq)
-
-### PRTS-PC 2.0 · The story so far
-
-[![Watch the PRTS-PC 2.0 film on Bilibili](images/prts-pc-2.0.png)](https://www.bilibili.com/video/BV1caUMzPEQW/)
-
-[Watch on Bilibili](https://www.bilibili.com/video/BV1caUMzPEQW/) · 1:54 · Chinese
-
-This film follows the original Chinese edition. The screenshots in this guide show Global.
-
-## First launch
-
-1. **Download the app.** Go to [Releases](https://github.com/zsl040720/PRTS-PC-global/releases). Under **Assets**, choose the ZIP whose name starts with `PRTS-PC-Global-`. The two **Source code** links do not contain the app.
-2. **Extract the entire ZIP** to a new folder outside your game folder. Open `ArkPC-Global` and run **`PRTS-PC-Global.exe`**. Keep the `app` folder next to it.
-3. **Choose a language**, then select **EN** or **TW**. Browse to that client's **`Arknights.exe`**, not the official launcher. Click **Start game**. Choosing a language does not switch servers.
-
-| Choose the interface language | Check the server before you start |
+| Battle stats · Enemy HP and squad damage | Battle flow · Speed and wave timing |
 | :---: | :---: |
-| [![Language picker with English selected](images/en-language.png)](images/en-language.png) | [![Launcher with the EN client selected](images/en-launcher.png)](images/en-launcher.png) |
+| [![Battle stats · Enemy HP and squad damage](images/en-stats.png)](images/en-stats.png) | [![Battle flow · Speed and wave timing](images/en-flow.png)](images/en-flow.png) |
 
-### Get your monthly key
+| Base · Collect resources and rotate staff | MAA link · Choose how to connect |
+| :---: | :---: |
+| [![Base · Collect resources and rotate staff](images/en-base.png)](images/en-base.png) | [![MAA link · Choose how to connect](images/en-maa.png)](images/en-maa.png) |
 
-Open [Discord](https://discord.gg/8uXhmBY9X5) and check the pinned messages for this month’s **PRTS-PC Global key**. You can also click **NO CARD KEY? GET ONE** on the sign-in screen.
+## Light or dark
 
-Press **F4** in the game. On your first visit, follow the welcome and notice screens. At **PASSWORD**, click **PASTE** to enter the key, then click the arrow. **Do not enter your Arknights password.**
+Switch themes from the top bar. Your settings stay put.
+
+<p align="center"><img src="images/en-theme.gif" width="640" alt="The same menu in light and dark themes"></p>
+
+## Make it yours
+
+| Arrange Island pages | Set your language and hotkeys |
+| :---: | :---: |
+| [![Arrange Island pages](images/en-pages.png)](images/en-pages.png) | [![Set your language and hotkeys](images/en-general.png)](images/en-general.png) |
 
 <details>
-<summary>Where do I paste the key?</summary>
+<summary>More settings: position, skins, lyrics and performance</summary>
 
-![PRTS-PC sign-in screen showing PASSWORD, PASTE and the arrow](images/en-signin.png)
+| Dock the Island on any of three edges | Choose a skin and adjust the size |
+| :---: | :---: |
+| [![Dock the Island on any of three edges](images/en-layout.png)](images/en-layout.png) | [![Choose a skin and adjust the size](images/en-day.png)](images/en-day.png) |
+
+| Adjust lyric timing | Choose the stats you want to see |
+| :---: | :---: |
+| [![Adjust lyric timing](images/en-music-card.png)](images/en-music-card.png) | [![Choose the stats you want to see](images/en-perf-card.png)](images/en-perf-card.png) |
 
 </details>
 
 ## The Island
 
-Hover over the Island at the top of the game window to expand it. Use the arrows to switch pages. In **Customize → Pages**, choose which pages to show and drag them into your preferred order.
+Hover to expand. Skip a track, check the forecast or spot a frame drop without leaving the game.
 
-| Weather | Performance |
+<p align="center"><a href="images/en-music.png"><img src="images/en-music.png" width="510" alt="Music playback and synced lyrics"></a></p>
+
+| Weather · Seven-day forecast | Performance · FPS and frame time |
 | :---: | :---: |
-| [![Taipei weather and the seven-day forecast](images/en-island.png)](images/en-island.png) | [![Frame rate and frame time over the last minute](images/en-perf.png)](images/en-perf.png) |
+| [![Weather · Seven-day forecast](images/en-island.png)](images/en-island.png) | [![Performance · FPS and frame time](images/en-perf.png)](images/en-perf.png) |
 
-Choose a city on the **Weather** row for a forecast. On **Performance**, select **FPS** to see the last minute of frame rates and frame times. The charts above use sample readings.
+## Get started
 
-### Music
+1. [Download the ZIP](https://github.com/zsl040720/PRTS-PC-global/releases) named `PRTS-PC-Global-*.zip` under **Assets**. Extract it outside your game folder.
+2. Run **`ArkPC-Global/PRTS-PC-Global.exe`**. Choose your language and server, select that client’s **`Arknights.exe`**, then click **Start game**.
+3. Press **F4** and follow the welcome screens. [Get a free access key](https://discord.gg/8uXhmBY9X5) from the Discord pins. Click **PASTE** beside **PASSWORD**, then the arrow. **Use the key, not your game password.**
 
-Start a track in a supported player, then open **Music** on the Island. Pause, skip or adjust the volume. When synced lyrics are available, **Mini lyrics** keeps the current line visible even after the Island closes.
+<details>
+<summary>Show the launcher and sign-in screens</summary>
 
-<p align="center"><a href="images/en-music.png"><img src="images/en-music.png" width="620" alt="Music controls and a highlighted line of lyrics"></a></p>
+| Language | Server and game folder |
+| :---: | :---: |
+| [![Language](images/en-language.png)](images/en-language.png) | [![Server and game folder](images/en-launcher.png)](images/en-launcher.png) |
 
-## Window size
+<p align="center"><a href="images/en-signin.png"><img src="images/en-signin.png" width="600" alt="Paste the free access key here"></a></p>
 
-If you use **MAA link**, a non-16:9 game window can cause missed clicks. When prompted in windowed mode, choose the size marked **Best**. In this example, a 1920 × 1200 window changes to 1600 × 900. You can cancel without resizing.
+</details>
 
-<p align="center"><a href="images/en-ratio.png"><img src="images/en-ratio.png" width="620" alt="Window size prompt recommending 1600 × 900"></a></p>
+<details>
+<summary>FAQs · Switching servers, updates and free keys</summary>
 
-## FAQ
+**How do I switch servers?**<br>
+Use the round button next to **Start game** to add the second client, then press **←** or **→**. Changing the language won’t change the server.
 
-**Can I switch servers without setting everything up again?**  
-Use the small round button beside **Start game** to add the other client. Once both paths are saved, switch with **←** or **→**. Each server needs its own installed game client.
+**The game won’t open.**<br>
+Close the game, finish updates in the official launcher and select the correct game executable. Keep the extracted `app` folder next to PRTS-PC.
 
-**Where can I change the language or theme?**  
-Open **Customize → General** for the language and menu hotkey. Use the switch at the top of the menu for light or dark mode. To change the launcher language, open the gear in the launcher.
+**My key expired.**<br>
+Copy the latest free key from the pinned messages on [Discord](https://discord.gg/8uXhmBY9X5). If you need help, share the error and your version, never your key.
 
-**Why is the game not starting?**  
-Close the game, open its official launcher and finish any pending updates. Exit the game before trying PRTS-PC again. Check that the selected executable belongs to the right server.
+</details>
 
-**My key expired. What should I do?**  
-Copy the latest key from the pinned messages on [Discord](https://discord.gg/8uXhmBY9X5). If the issue continues, tell us your server, PRTS-PC version and the exact error. Please keep your key and account details out of screenshots.
+<details>
+<summary>MAA · Check your window size</summary>
+
+For accurate clicks, use a **16:9** game window. When prompted, choose the size marked **Best** or cancel to keep your current size.
+
+<p align="center"><a href="images/en-ratio.png"><img src="images/en-ratio.png" width="560" alt="Window size recommendations"></a></p>
+
+</details>
+
+## PRTS-PC 2.0 · The film
+
+[![Watch the PRTS-PC 2.0 film on Bilibili](images/prts-pc-2.0.png)](https://www.bilibili.com/video/BV1caUMzPEQW/)
+
+[Watch on Bilibili](https://www.bilibili.com/video/BV1caUMzPEQW/) · 1:54 · Chinese edition
